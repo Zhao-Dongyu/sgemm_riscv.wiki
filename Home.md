@@ -321,6 +321,18 @@ vfmacc.vf v20,  ft1, v0
 
 总之，做这些工作让我从很多大佬那里学到了很多知识，非常感谢。同时也希望本文能帮助到更多的人。
 
+# 致谢
+
+- [BLISlab: A Sandbox for Optimizing GEMM](https://github.com/flame/blislab)
+
+    这个项目让我了解了如何优化GEMM。
+
+- [riscv平台优化矩阵乘(基于blislab优化实践)](https://github.com/surez-ok/blislab_riscv)
+
+    我基于这个项目进行了实验和探索。
+
+- 感谢丁大佬的指导。
+
 # 参考文章
 
 [OpenPPL 公开课 | RISC-V 技术解析](https://zhuanlan.zhihu.com/p/474684731)
