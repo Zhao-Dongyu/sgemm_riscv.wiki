@@ -2,7 +2,7 @@ Welcome to the sgemm_riscv wiki!
 
 To view the Chinese version please click [here](https://github.com/Zhao-Dongyu/sgemm_riscv/wiki/Home_cn)
 
-【 :exclamation: This article contains many animated images, which will load approximately 40MB of image resources. Please be patient. :smile: 】
+[ :exclamation: This article contains many animated images, which will load approximately 40MB of image resources. Please be patient. :smile: ]
 
 <img src=https://github.com/Zhao-Dongyu/sgemm_riscv/blob/main/data/result_all.png width=70% />
 
@@ -36,7 +36,7 @@ The computational complexity of matrix multiplication is calculated as `2 * M * 
 
 # Prepare
 
-The related code is located in `./prepare/`。
+The related code is located in `./prepare/`.
 
 ## Test Cross-Compilation
 
@@ -69,7 +69,7 @@ According to [OpenPPL Public Course | RISC-V Technical Analysis](https://zhuanla
 
 # SGEMM Optimization
 
-Related code is located in `./sgemm/`。
+Related code is located in `./sgemm/`.
 
 ## Usage
 
